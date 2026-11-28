@@ -10,7 +10,7 @@ def test_checkout_disabled_for_empty_cart():
 
 
 def test_checkout_enabled_with_items():
-    assert can_checkout(ITEMS) is False
+    assert can_checkout(ITEMS) is True
 
 
 def test_checkout_invalid_cart_type():
